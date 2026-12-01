@@ -6,9 +6,9 @@ I also build things myself.
 
 ## What I build
 
-- **[Tavo Stack](https://github.com/gusfeliciano/tavostack)**: a project memory bank for Claude Code. It keeps a project's context in Markdown files in the repository, so a coding agent picks up where the last session left off. Use it as a plugin or copy it into a project.
+- **[Kitbag](https://github.com/gusfeliciano/kitbag)**: a project memory bank for Claude Code. It keeps a project's context in Markdown files in the repository, so a coding agent picks up where the last session left off. Use it as a plugin or copy it into a project.
 
-Tavo Stack continues my earlier project, Serel Memory.
+Kitbag continues my earlier project, Serel Memory.
 
 ## What I'm into
 
